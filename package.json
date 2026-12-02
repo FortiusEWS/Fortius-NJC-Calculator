@@ -1,0 +1,21 @@
+{
+  "name": "fortius-netlify-functions",
+  "version": "1.0.0",
+  "description": "Netlify serverless functions for Fortius NJC Care Calculator",
+  "private": true,
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "netlify dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.6.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "docx": "^8.5.0",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
